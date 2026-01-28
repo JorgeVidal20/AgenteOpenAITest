@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  turbopack: {}, // <--- AÑADE ESTO AQUÍ
   webpack: (config) => {
     config.resolve.alias = {
       ...(config.resolve.alias ?? {}),
